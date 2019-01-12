@@ -24,7 +24,7 @@ To start playing you'll need to run "EntyPoint" class which is the only main con
 First, you'll need to click "load game from csv" and chose a map from the data folder.                                      
 Then if you chose to play the game by yourself, after you loaded a map, you need to click on the map to place the "player" which you'll control. After that you'll need to click "start playing" in the menu and you're ready to go. Once everything is setup you can click on any point on the map and the player will move one in this direction and the whole game will update. It should look like that: 
 ![capture](https://user-images.githubusercontent.com/44902361/51075235-82151700-1691-11e9-815a-efd3ab967bc0.PNG)            
-You can see the black boxes, the player is the orange packman and the white packman is the robot packman.
+You can see the black boxes, the player is the orange packman and the white packman is the robot packman.                   
 If you want to let the game play itself, instead of clicking "Start playing", choose the "Run Algorithm" option.           
 Once the game is finished, your score is sent to a data base (you can view it [here](https://liad.cloud/) ) and the score is compared to the whole data base and your % of the top is printed.                                                       
 **About the algorithm:**                                                                                                   
